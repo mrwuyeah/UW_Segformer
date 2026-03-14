@@ -1,0 +1,9 @@
+data/
+data.zip
+pretrained/
+work_dirs/
+*.pth
+*.log
+__pycache__/
+*.pyc
+.vscode/
